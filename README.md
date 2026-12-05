@@ -111,7 +111,7 @@ Superstore-Sales-Profitability-Analysis/
 └── README.md
 ```
 
-**LinkedIn**
+[View Dashboard On LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7535018623925469184/)
 
 ## Conclusion
 
